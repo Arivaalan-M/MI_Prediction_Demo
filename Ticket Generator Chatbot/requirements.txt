@@ -1,0 +1,12 @@
+Flask
+requests
+python-dotenv
+ollama
+langchain
+langchain-community
+pandas
+langgraph
+chromadb
+pymupdf
+langchain-ollama
+sentence-transformers

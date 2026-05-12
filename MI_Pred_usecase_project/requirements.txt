@@ -1,0 +1,29 @@
+fastapi
+uvicorn[standard]
+pydantic
+xgboost
+joblib
+python-multipart
+streamlit
+reportlab
+aiofiles
+pyyaml
+spacy
+sentence-transformers
+
+# fastapi
+# uvicorn[standard]
+# pydantic
+# pandas
+# numpy
+# scikit-learn
+# xgboost
+# joblib
+# python-multipart
+# streamlit
+# matplotlib
+# seaborn
+# reportlab
+# pyyaml
+# spacy
+# sentence-transformers

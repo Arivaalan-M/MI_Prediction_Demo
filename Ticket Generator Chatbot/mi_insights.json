@@ -1,0 +1,21 @@
+{
+    "generated_time": "2026-05-12 10:19:23",
+    "total_predicted_mi": 128,
+    "top_category": "Unknown",
+    "top_category_percentage": 100.0,
+    "category_analysis": [
+        {
+            "category": "Unknown",
+            "count": 128,
+            "percentage": 100.0
+        }
+    ],
+    "subcategory_analysis": [
+        {
+            "subcategory": "Unknown",
+            "count": 128,
+            "percentage": 100.0
+        }
+    ],
+    "ai_summary": "Most future Major Incidents are expected from Unknown category with 100.0% probability."
+}

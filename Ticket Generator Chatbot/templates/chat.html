@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ServiceNow Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <div class="sidebar">
+
+        <div class="sidebar-top">
+            <span class="username">
+                Hello, <strong>{{ session['user'] }}</strong> 👋
+            </span>
+        </div>
+
+        <div class="sidebar-middle">
+            <h3 style="font-size: 14px; color: #555; margin-bottom: 10px;">Recent Tickets</h3>
+            <p id="no-tickets" style="font-size: 13px; color: #999;">Loading tickets...</p>
+            <ul id="ticket-list" class="ticket-list"></ul>
+            <p class="refresh-indicator">Last refreshed: <span id="refresh-time"></span></p>
+        </div>
+
+        <div class="sidebar-bottom">
+            <form method="POST" action="/logout">
+                <button type="submit" class="logout-button">
+                    ➜] Logout
+                </button>
+            </form>
+            <button id="inject-button" class="inject-button">
+                🖳 Monitoring Tickets 
+            </button>
+            <button id="mi-process-button" class="mi-button">
+                ⚙️ Process Major Incidents
+            </button>
+        </div>
+
+    </div>
+
+    <div class="chat-main">
+        <div class="chat-header">
+            <h2>ServiceNow Assistant</h2>
+            <p>Describe your issue and I’ll create a ticket instantly.</p>
+        </div>
+
+        <div class="chat-messages" id="chat-messages"></div>
+
+        <div class="chat-input">
+            <input type="text" id="message-input" placeholder="Type your message..." autocomplete="off" />
+            <button id="send-button">Send</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

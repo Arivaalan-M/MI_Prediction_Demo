@@ -1,0 +1,352 @@
+/* ================= GLOBAL ================= */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+.chat-container {
+    display: flex;
+    height: 100vh;
+    background: #ffffff;
+}
+
+/* ================= LOGIN PAGE ================= */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+}
+
+.login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-title {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #2575fc;
+}
+
+.login-subtitle {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.input-group input:focus {
+    border-color: #2575fc;
+    outline: none;
+}
+
+.login-button {
+    width: 100%;
+    padding: 12px;
+    background: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background: #1a5bb8;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+    width: 300px;
+    background: #f8f9fa;
+    border-right: 1px solid #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.sidebar-top {
+    margin-bottom: 20px;
+}
+
+.username {
+    font-size: 16px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* --- NEW: Ticket List Styles --- */
+.sidebar-middle {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+.ticket-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ticket-list li {
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border-left: 4px solid #2575fc;
+}
+
+.ticket-number {
+    font-weight: bold;
+    color: #2575fc;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.ticket-desc {
+    font-size: 12px;
+    color: #555;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 4px;
+}
+
+.ticket-date {
+    font-size: 11px;
+    color: #999;
+    text-align: right;
+}
+
+.refresh-indicator {
+    font-size: 11px;
+    color: #aaa;
+    margin-top: 10px;
+    text-align: center;
+}
+/* ------------------------------- */
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.logout-button {
+    width: 100%;
+    padding: 10px;
+    background: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.logout-button:hover {
+    background: #1a5bb8;
+}
+
+.mi-button {
+    width: 100%;
+    padding: 12px;
+    background: #ff9800;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.mi-button:hover {
+    background: #e68900;
+}
+
+.mi-button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+.inject-button {
+    width: 100%;
+    padding: 12px;
+    background: #4CAF50; /* Green */
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.inject-button:hover {
+    background: #45a049;
+}
+
+.inject-button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* ================= CHAT AREA ================= */
+.chat-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    padding: 20px;
+    background: #2575fc;
+    color: white;
+    text-align: center;
+}
+
+.chat-header h2 {
+    margin: 0;
+}
+
+.chat-header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+.chat-messages {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background: #f0f2f5;
+}
+
+/* ================= CHAT BUBBLES ================= */
+.message {
+    max-width: 70%;
+    margin-bottom: 15px;
+    padding: 12px 18px;
+    border-radius: 20px;
+    word-wrap: break-word;
+}
+
+.message.user {
+    background: #2575fc;
+    color: white;
+    margin-left: auto;
+    border-bottom-right-radius: 4px;
+}
+
+.message.bot {
+    background: #e4e6eb;
+    color: #333;
+    margin-right: auto;
+    border-bottom-left-radius: 4px;
+}
+
+.message p {
+    margin: 0;
+}
+
+.timestamp {
+    display: block;
+    font-size: 11px;
+    color: rgba(255,255,255,0.7);
+    margin-top: 5px;
+    text-align: right;
+}
+
+.message.bot .timestamp {
+    color: #888;
+}
+
+/* ================= TYPING ANIMATION ================= */
+.bubbling {
+    display: flex;
+    align-items: center;
+    background: #e4e6eb;
+    padding: 15px;
+    border-radius: 20px;
+    max-width: 60px;
+    margin-bottom: 15px;
+    border-bottom-left-radius: 4px;
+}
+
+.bubbling .dot {
+    width: 8px;
+    height: 8px;
+    background: #999;
+    border-radius: 50%;
+    margin: 0 4px;
+    animation: bubble 1.2s infinite;
+}
+
+.bubbling .dot:nth-child(2) { animation-delay: 0.2s; }
+.bubbling .dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes bubble {
+    0%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-6px); }
+}
+
+/* ================= INPUT AREA ================= */
+.chat-input {
+    display: flex;
+    padding: 15px;
+    background: white;
+    border-top: 1px solid #e0e0e0;
+}
+
+#message-input {
+    flex: 1;
+    padding: 12px 20px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    font-size: 15px;
+    margin-right: 10px;
+}
+
+#message-input:focus {
+    outline: none;
+    border-color: #2575fc;
+}
+
+#send-button {
+    padding: 12px 25px;
+    background: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+#send-button:hover {
+    background: #1a5bb8;
+}
